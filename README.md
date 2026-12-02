@@ -29,6 +29,10 @@ Earlier games in the trilogy: [Souten no Haou English Patch](https://github.com/
 
 The English manual is at `html/manual/index.html`. You can also reach it from the launcher’s **Manual** button through the Web Content page.
 
+## Clicking through the opening scene
+
+During the shooting-star sequence, clicking again while the screen is fading can shorten the transition to a brief white flash. This is normal behavior in the original, unpatched Japanese game as well. To see the full transition, click once to advance the finished line and let the next character appear before clicking again.
+
 ## Existing saves
 
 The patch uses the original Japanese save folder. Existing saves can be loaded after installation. If you used the earlier local v1.0 ZIP, extracting this release over it also restores the correct launcher title.
