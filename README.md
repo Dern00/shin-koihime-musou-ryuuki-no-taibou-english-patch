@@ -4,7 +4,7 @@
 
 An unofficial English translation of *Ambition of the Ryuu Banner* (真・恋姫†夢想-革命- 劉旗の大望), the third game in BaseSon’s *Shin Koihime † Musou -Kakumei-* trilogy for Windows.
 
-**v1.0 · Full English patch for the main campaign, camp episodes, battles, and Extras**
+**v1.0 · English patch for the base game, including the main campaign, camp episodes, battles, and Extras.** [Optional add-on coverage](#optional-add-ons)
 
 [![Download v1.0](download.svg)](https://github.com/Dern00/shin-koihime-musou-ryuuki-no-taibou-english-patch/releases/download/v1.0/Shin_Koihime_Musou_Ryuuki_no_Taibou_English_Patch_v1.0.zip)
 
@@ -39,7 +39,7 @@ The patch uses the original Japanese save folder. Existing saves can be loaded a
 
 ## Optional add-ons
 
-This release targets the base game. Playback of the separately supplied append content has not been verified with the original add-on assets installed.
+**The v1.0 ZIP does not include or unlock the official append (add-on) packs.** Those separately distributed files were unavailable for translation and testing. The base game itself contains the scenario scripts for two bonus stories, *Dawn Bath* and *Peach Blossoms by Night*. The patch includes English text for those scripts. Playback with the official add-ons installed is unverified.
 
 ## Removing the patch
 
