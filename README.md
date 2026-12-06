@@ -8,6 +8,17 @@ An unofficial English translation of *Ambition of the Ryuu Banner* (真・恋姫
 
 [![Download v1.0](download.svg)](https://github.com/Dern00/shin-koihime-musou-ryuuki-no-taibou-english-patch/releases/download/v1.0/Shin_Koihime_Musou_Ryuuki_no_Taibou_English_Patch_v1.0.zip)
 
+## Hotfix for the official Ver. 2.0 game update
+
+If you use BaseSon’s official Ver. 2.0 update, **keep `update01.int` and `update05.int` in the game folder**. The hotfix keeps the revised camp route and story corrections in English and adds 24 English battle titles to the save and load screens. Gallery is available from the start. Use **Unlock All** in the lower left to show all pictures and scenes, then turn it off to return to the entries you’ve earned.
+
+[Download the Ver. 2.0 hotfix (110.3 KiB)](https://github.com/Dern00/shin-koihime-musou-ryuuki-no-taibou-english-patch/releases/download/v1.0/Ryuuki_English_v1.0_Official_Ver2.0_Hotfix.zip) · [SHA-256 checksum](https://github.com/Dern00/shin-koihime-musou-ryuuki-no-taibou-english-patch/releases/download/v1.0/Ryuuki_English_v1.0_Official_Ver2.0_Hotfix.zip.sha256)
+
+1. Close the game and launcher. Install the full v1.0 English patch first if you haven’t already.
+2. In the folder containing `ryuki.exe`, back up the full English `update99.int` (963,510,760 bytes) outside the game folder. **Rename the copy in the game folder to `update98.int`.** If that name is already in use, check which mod supplied it before proceeding.
+3. Copy the small `update99.int` from the hotfix ZIP into the game folder. Keep both English archives alongside the official files.
+4. To update the English manual, back up `html/manual/html/playguide.html` and copy the hotfix’s `html` folder into the game folder. Launch the game normally.
+
 [Installation](#installation) · [Existing saves](#existing-saves) · [Removing the patch](#removing-the-patch) · [Report an issue](https://github.com/Dern00/shin-koihime-musou-ryuuki-no-taibou-english-patch/issues)
 
 Earlier games in the trilogy: [Souten no Haou English Patch](https://github.com/Dern00/shin-koihime-musou-souten-no-haou-english-patch) · [Songo no Ketsumyaku English Patch](https://github.com/Dern00/shin-koihime-musou-songo-no-ketsumyaku-english-patch)
@@ -25,7 +36,7 @@ Earlier games in the trilogy: [Souten no Haou English Patch](https://github.com/
 1. Install the original Japanese Windows game and confirm it launches on your PC. Close the game and launcher, then back up your game folder and saves.
 2. Download the **v1.0 patch ZIP** using the button above.
 3. Extract the contents directly into the folder containing `ryuki.exe` and `bootmenu.exe`. Keep the `config` and `html` subfolders in place and allow files to be replaced.
-4. Open `bootmenu.exe` and choose **Launch Game**. The launcher keeps its original Japanese window title to find the registered installation. For a separate copy, start its own `ryuki.exe` directly.
+4. If you use the official Ver. 2.0 update, apply the [Ver. 2.0 hotfix](#hotfix-for-the-official-ver-20-game-update) before launching. Open `bootmenu.exe` and choose **Launch Game**. The launcher keeps its original Japanese window title to find the registered installation. For a separate copy, start its own `ryuki.exe` directly.
 
 The English manual is at `html/manual/index.html`. You can also reach it from the launcher’s **Manual** button through the Web Content page.
 
@@ -42,6 +53,8 @@ The patch uses the original Japanese save folder. Existing saves can be loaded a
 **The v1.0 ZIP does not include or unlock the official append (add-on) packs.** Those separately distributed files were unavailable for translation and testing. The base game itself contains the scenario scripts for two bonus stories, *Dawn Bath* and *Peach Blossoms by Night*. The patch includes English text for those scripts. Playback with the official add-ons installed is unverified.
 
 ## Removing the patch
+
+To undo only the hotfix, close the game and launcher, move the small `update99.int` out of the game folder, and rename the full English `update98.int` back to `update99.int`. Restore the backed-up manual page if you replaced it.
 
 Close the game and launcher. Restore your backed-up game folder, or reinstall the Japanese game into an empty folder. The game stores saves separately.
 
