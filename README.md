@@ -12,7 +12,7 @@ An unofficial English translation of *Ambition of the Ryuu Banner* (真・恋姫
 
 If you use BaseSon’s official Ver. 2.0 update, **keep `update01.int` and `update05.int` in the game folder**. The hotfix keeps the revised camp route and story corrections in English and adds 24 English battle titles to the save and load screens. Gallery is available from the start. Use **Unlock All** in the lower left to show all pictures and scenes, then turn it off to return to the entries you’ve earned.
 
-[Download the Ver. 2.0 hotfix (110.3 KiB)](https://github.com/Dern00/shin-koihime-musou-ryuuki-no-taibou-english-patch/releases/download/v1.0/Ryuuki_English_v1.0_Official_Ver2.0_Hotfix.zip) · [SHA-256 checksum](https://github.com/Dern00/shin-koihime-musou-ryuuki-no-taibou-english-patch/releases/download/v1.0/Ryuuki_English_v1.0_Official_Ver2.0_Hotfix.zip.sha256)
+[Download the Ver. 2.0 hotfix (110.3 KiB)](https://github.com/Dern00/shin-koihime-musou-ryuuki-no-taibou-english-patch/releases/download/v1.0/Ver2.0_Hotfix_Ryuuki_English_v1.0.zip) · [SHA-256 checksum](https://github.com/Dern00/shin-koihime-musou-ryuuki-no-taibou-english-patch/releases/download/v1.0/Ver2.0_Hotfix_Ryuuki_English_v1.0.zip.sha256)
 
 1. Close the game and launcher. Install the full v1.0 English patch first if you haven’t already.
 2. In the folder containing `ryuki.exe`, back up the full English `update99.int` (963,510,760 bytes) outside the game folder. **Rename the copy in the game folder to `update98.int`.** If that name is already in use, check which mod supplied it before proceeding.
